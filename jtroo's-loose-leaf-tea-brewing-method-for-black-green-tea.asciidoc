@@ -6,7 +6,7 @@ I find this method does not work so well for herbal tea/tisane (i.e. not camelli
 
 This method creates tea that may taste a bit weaker than expected, particularly for black tea. I usually drink tea without food so that I can taste the tea by itself. This is only here as reference; there is no One True Method to brewing tea. Brew using the leaves and methods that taste good to you.
 
-== Prerequisites
+= Prerequisites
 
 * 1 mug, microwave-safe if you're lazy like me
 * 1 microwave or kettle to heat water
@@ -15,25 +15,25 @@ This method creates tea that may taste a bit weaker than expected, particularly 
 * 1 small plate or other container in which to put your filter after steeping. I use the finum tea basket's lid.
 * 1 tea spoon for putting leaves into the filter, and then for tasting the tea when still too hot
 
-== When I use milk
+= When I use milk
 
 I never put milk in green tea. I don't like the flavour of it. Your preferences may vary.
 
 I try to avoid milk in black tea by brewing it weaker than others might. I add milk only if I've accidentally brewed the tea to be too strong. Milk dilutes the flavour and helps hide bitterness. I'm sure someone more informed than me can explain the food chemistry behind this, but anecdotally it works for me.
 
-== Step 1: put leaves into your filter
+= Step 1: put leaves into your filter
 
 I don't think too hard about how much I put in. A slightly rounded non-measuring teaspoon is a decent first approximation for most. Refine your preference over time. Adjust amount to water volume and to preference.
 
-== Step 2: heat water to approximately the appropriate temperature
+= Step 2: heat water to approximately the appropriate temperature
 
-=== T.L.D.R. of my preferences:
+== T.L.D.R. of my preferences:
 
 - Gyokuro: 50-60C
 - Green tea: 70-90C (depends on type)
 - Black tea: 90-100C
 
-=== Long-winded version
+== Long-winded version
 
 Different types of tea call for different water temperatures. The chemistry of this has something to do with varying rates of chemical extraction from the tea leaf. I don't know the exact science but it sounds plausible so I accept it.
 
@@ -46,7 +46,7 @@ Many electric kettles have a minimum water amount which is larger than what a mu
 
 I'm not sure what temperature the water reaches at these timings but it seems to brew fine and I like how it turns out.
 
-== Step 3: steep your tea (first steeping)
+= Step 3: steep your tea (first steeping)
 
 Steep for 30-60 seconds, to taste and adjusted for preferences and for the type of tea leaf. After steeping, remove your filter and put it on a plate. Save this for later.
 
@@ -54,7 +54,7 @@ If the tea tastes too weak, you can steep the leaves again. If you choose to ste
 
 To taste your tea if it's still too hot, use the teaspoon. Blow and slurp.
 
-== Step 4: steep your tea (second steeping)
+= Step 4: steep your tea (second steeping)
 
 Prepare more water.
 
@@ -62,7 +62,7 @@ Steep for 5-30 seconds, to taste and adjusted for your preferences. The duration
 
 Judge based on colour and/or taste.
 
-== Step 5: steep your tea (third steeping and onward)
+= Step 5: steep your tea (third steeping and onward)
 
 Prepare more water.
 
@@ -72,7 +72,7 @@ If you brew your tea on the weaker side, you may get four or more steepings out 
 
 Judge based on colour and/or taste.
 
-== Conclusion
+= Summary
 
 The first steeping is the easiest and most consistent. The second onwards will be more inconsistent. I don't think too hard about it; I just guess and leave the taste as a surprise each time. If black tea ends up too strong, I may add milk. If green tea ends up too strong, I may dilute it with more water. If the tea is too weak, I steep again.
 
